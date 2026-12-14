@@ -1,8 +1,8 @@
-\# Air Quality Index (AQI) Prediction
+**\# Air Quality Index (AQI) Prediction**
 
 
 
-\## Overview
+**\## Overview**
 
 This project uses machine learning to predict the Air Quality Index (AQI) based on air pollutant concentrations in Indian cities.
 
@@ -16,7 +16,7 @@ Two regression algorithms are implemented and compared:
 
 
 
-\## Dataset
+**\## Dataset**
 
 The project uses the Air Quality Data in India dataset from Kaggle.
 
@@ -34,7 +34,7 @@ The dataset file used is `city\_day.csv`.
 
 
 
-\## Technologies Used
+**\## Technologies Used**
 
 \- Python
 
@@ -52,7 +52,7 @@ The dataset file used is `city\_day.csv`.
 
 
 
-\## Project Workflow
+**\## Project Workflow**
 
 1\. Load and explore the air quality dataset.
 
@@ -70,7 +70,7 @@ The dataset file used is `city\_day.csv`.
 
 
 
-\## Features Used
+**\## Features Used**
 
 \- PM2.5
 
@@ -90,7 +90,7 @@ The dataset file used is `city\_day.csv`.
 
 
 
-\## Model Performance
+**\## Model Performance**
 
 \------------------------------------------------------
 
@@ -108,8 +108,7 @@ Based on these results, Linear Regression performed better on the test dataset.
 
 
 
-\## Future Improvements
-
+****\## Future Improvements**
 \- Experiment with additional machine learning algorithms.
 
 \- Perform hyperparameter tuning.
